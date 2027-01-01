@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "pingbooster",
+  "version": "${version}",
+  "name": "PingBooster",
+  "description": "Local ping-latency visual test toggle. Does not alter network traffic.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.luko.pingbooster.PingBoosterClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
